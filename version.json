@@ -1,0 +1,9 @@
+{
+ "code": 10,
+ "name": "1.4.2",
+ "apk": "MG-Player-1.4.2.apk",
+ "sha256": "f15c1d0c6f07b48ef2436fcc980f8af61451a541673171d0a99b04f62d931f45",
+ "size": 82850385,
+ "ar": "• إصلاح كراش كان بيحصل عند التنقل بين التابات البعيدة أو الرجوع للشاشة الرئيسية",
+ "en": "• Fixed a crash when switching between distant tabs or returning to the home screen"
+}
